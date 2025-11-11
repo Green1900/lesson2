@@ -1,0 +1,24 @@
+body {
+    background-color: red;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 10px;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: blue;
+    transition: background-color 2s 500ms;
+}
+
+.inf:hover {
+    background-color: brown;
+}
+
